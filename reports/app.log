@@ -1,0 +1,62 @@
+2026-12-17 20:36:25,789 | INFO | predictive_maintenance | Application started
+2026-12-17 20:36:25,796 | WARNING | predictive_maintenance | High failure probability detected
+2026-12-17 20:36:25,797 | ERROR | predictive_maintenance | Database operation failed
+2026-12-17 20:36:25,797 | CRITICAL | predictive_maintenance | Model artifact unavailable
+2026-12-17 20:37:00,265 | INFO | predictive_maintenance | Application started
+2026-12-17 20:37:00,265 | WARNING | predictive_maintenance | High failure probability detected
+2026-12-17 20:37:00,266 | ERROR | predictive_maintenance | Database operation failed
+2026-12-17 20:37:00,266 | CRITICAL | predictive_maintenance | Model artifact unavailable
+2026-12-17 20:37:41,126 | INFO | predictive_maintenance | Application started
+2026-12-17 20:37:41,129 | WARNING | predictive_maintenance | High failure probability detected
+2026-12-17 20:37:41,130 | ERROR | predictive_maintenance | Database operation failed
+2026-12-17 20:37:41,130 | CRITICAL | predictive_maintenance | Model artifact unavailable
+2026-12-17 20:37:51,413 | INFO | predictive_maintenance | Application started
+2026-12-17 20:37:51,413 | WARNING | predictive_maintenance | High failure probability detected
+2026-12-17 20:37:51,413 | ERROR | predictive_maintenance | Database operation failed
+2026-12-17 20:37:51,413 | CRITICAL | predictive_maintenance | Model artifact unavailable
+2026-12-17 20:37:57,479 | INFO | predictive_maintenance | Application started
+2026-12-17 20:37:57,480 | WARNING | predictive_maintenance | High failure probability detected
+2026-12-17 20:37:57,480 | ERROR | predictive_maintenance | Database operation failed
+2026-12-17 20:37:57,480 | CRITICAL | predictive_maintenance | Model artifact unavailable
+2026-12-17 20:38:07,786 | INFO | predictive_maintenance | Application started
+2026-12-17 20:38:07,786 | WARNING | predictive_maintenance | High failure probability detected
+2026-12-17 20:38:07,786 | ERROR | predictive_maintenance | Database operation failed
+2026-12-17 20:38:07,786 | CRITICAL | predictive_maintenance | Model artifact unavailable
+2026-12-17 20:38:37,380 | INFO | predictive_maintenance | Application started
+2026-12-17 20:38:37,380 | WARNING | predictive_maintenance | High failure probability detected
+2026-12-17 20:38:37,380 | ERROR | predictive_maintenance | Database operation failed
+2026-12-17 20:38:37,380 | CRITICAL | predictive_maintenance | Model artifact unavailable
+2026-12-17 20:38:42,038 | INFO | predictive_maintenance | Application started
+2026-12-17 20:38:42,038 | WARNING | predictive_maintenance | High failure probability detected
+2026-12-17 20:38:42,038 | ERROR | predictive_maintenance | Database operation failed
+2026-12-17 20:38:42,038 | CRITICAL | predictive_maintenance | Model artifact unavailable
+2026-12-17 20:39:41,318 | INFO | predictive_maintenance | Application started
+2026-12-17 20:39:41,318 | WARNING | predictive_maintenance | High failure probability detected
+2026-12-17 20:39:41,318 | ERROR | predictive_maintenance | Database operation failed
+2026-12-17 20:39:41,319 | CRITICAL | predictive_maintenance | Model artifact unavailable
+2026-12-17 20:40:02,626 | INFO | predictive_maintenance | Application started
+2026-12-17 20:40:02,626 | WARNING | predictive_maintenance | High failure probability detected
+2026-12-17 20:40:02,626 | ERROR | predictive_maintenance | Database operation failed
+2026-12-17 20:40:02,626 | CRITICAL | predictive_maintenance | Model artifact unavailable
+2026-12-17 20:40:08,379 | INFO | predictive_maintenance | Application started
+2026-12-17 20:40:08,380 | WARNING | predictive_maintenance | High failure probability detected
+2026-12-17 20:40:08,380 | ERROR | predictive_maintenance | Database operation failed
+2026-12-17 20:40:08,380 | CRITICAL | predictive_maintenance | Model artifact unavailable
+2026-12-17 20:40:41,370 | INFO | predictive_maintenance | Application started
+2026-12-17 20:40:41,370 | WARNING | predictive_maintenance | High failure probability detected
+2026-12-17 20:40:41,370 | ERROR | predictive_maintenance | Database operation failed
+2026-12-17 20:40:41,370 | CRITICAL | predictive_maintenance | Model artifact unavailable
+2026-12-17 20:41:51,639 | INFO | predictive_maintenance | Application started
+2026-12-17 20:41:51,639 | WARNING | predictive_maintenance | High failure probability detected
+2026-12-17 20:41:51,640 | ERROR | predictive_maintenance | Database operation failed
+2026-12-17 20:41:51,640 | CRITICAL | predictive_maintenance | Model artifact unavailable
+2026-12-17 20:41:57,180 | INFO | predictive_maintenance | Application started
+2026-12-17 20:41:57,180 | WARNING | predictive_maintenance | High failure probability detected
+2026-12-17 20:41:57,180 | ERROR | predictive_maintenance | Database operation failed
+2026-12-17 20:41:57,180 | CRITICAL | predictive_maintenance | Model artifact unavailable
+2026-12-19 19:11:44,508 | INFO | predictive_maintenance | ML model loaded from models\predictive_maintenance_v1.joblib
+2026-12-19 19:12:05,886 | INFO | predictive_maintenance | Starting Industrial Predictive Maintenance API
+2026-12-19 19:12:07,667 | INFO | predictive_maintenance | ML model loaded from models\predictive_maintenance_v1.joblib
+2026-12-19 22:18:38,973 | INFO | predictive_maintenance | Application shutdown complete.
+2026-12-19 22:19:18,350 | INFO | predictive_maintenance | Starting Industrial Predictive Maintenance API
+2026-12-19 22:19:25,431 | INFO | predictive_maintenance | ML model loaded from models\predictive_maintenance_v1.joblib

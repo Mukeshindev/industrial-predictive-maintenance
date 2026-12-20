@@ -1,0 +1,17 @@
+{
+    "model_name": "Industrial Predictive Maintenance",
+    "model_version": "v1",
+    "algorithm": "Random Forest",
+    "target": "Machine failure",
+    "features": [
+        "Type",
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]",
+        "Temperature Difference [K]",
+        "Mechanical Power [W]"
+    ],
+    "threshold": null
+}
